@@ -1,0 +1,16 @@
+{
+  "name": "immersive-3d-restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aurelia - Immersive 3D Restaurant Website with Real-Time Reservations & Admin Dashboard",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm run start --prefix server",
+    "generate:models": "node scripts/generate-models.mjs",
+    "test:server": "npm test --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
